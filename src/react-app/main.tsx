@@ -1,0 +1,16 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "@/react-app/index.css";
+import App from "@/react-app/App.tsx";
+import { AuthProvider } from "@/react-app/lib/auth";
+import { ThemeProvider } from "@/react-app/lib/theme";
+
+createRoot(document.getElementById("root")!).render(
+  <StrictMode>
+    <ThemeProvider>
+      <AuthProvider>
+        <App />
+      </AuthProvider>
+    </ThemeProvider>
+  </StrictMode>
+);
